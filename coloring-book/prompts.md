@@ -1,8 +1,8 @@
-# Image prompts for the remaining 23 pages
+# Image prompts for all 30 pages (build every page in ChatGPT so the style matches)
 
 Paste each prompt into ChatGPT (or any image tool), portrait 3:4 or taller (aim for 2550x3300 px if you can).
 Make one image per prompt. Reject any with filled black areas, grey shading, color or text, and regenerate.
-Save files as `08.png`, `09.png`, ... using the numbers below, then send them back.
+Save files as `01.png`, `02.png`, ... `30.png` using the numbers below, then send them back.
 
 KDP: declare AI-generated images when uploading.
 
@@ -11,6 +11,13 @@ KDP: declare AI-generated images when uploading.
 
 | # | Prompt subject | Caption: name / country / fact |
 |---|---|---|
+| 01 | The Eiffel Tower in Paris on a sunny day, a few clouds, trees and a small garden at its base | Eiffel Tower / Paris, France / Built in 1889, it is 330 metres tall. |
+| 02 | The Taj Mahal with its central dome, four minarets, a long reflecting pool and trees, clouds | Taj Mahal / Agra, India / Made of white marble, it took about 20 years to build. |
+| 03 | The Great Pyramids of Giza with the Sphinx, a camel, palm trees and a big sun over desert dunes | Pyramids of Giza / Giza, Egypt / The Great Pyramid was the tallest structure on Earth for 3,800 years. |
+| 04 | The Great Wall of China winding over green mountains with a watchtower in the foreground, clouds and trees | Great Wall of China / China / The wall stretches more than 20,000 kilometres. |
+| 05 | Mount Fuji with a traditional five-story pagoda, cherry blossom trees and a small lake in front | Mount Fuji / Japan / At 3,776 metres, it is Japan's tallest mountain. |
+| 06 | The Statue of Liberty on her island pedestal with the New York skyline behind, waves and a small sailboat, clouds | Statue of Liberty / New York, USA / France gave her to the United States in 1886. |
+| 07 | The Leaning Tower of Pisa and the cathedral beside it on a grassy lawn, a few trees, clouds | Leaning Tower of Pisa / Italy / It began to lean while it was being built, because the ground was soft. |
 | 08 | Big Ben clock tower and the Houses of Parliament in London beside the River Thames, a red double-decker bus, clouds | Big Ben / London, United Kingdom / Big Ben is really the name of the great bell inside the tower. |
 | 09 | The Sydney Opera House with sail-shaped roofs next to the harbour bridge, sailboats, seagulls, clouds | Sydney Opera House / Sydney, Australia / Its roof is covered with about 1 million tiles. |
 | 10 | Christ the Redeemer statue with open arms on Corcovado mountain above Rio de Janeiro bay, palm trees, clouds | Christ the Redeemer / Rio de Janeiro, Brazil / The statue is 30 metres tall. |
@@ -38,4 +45,4 @@ KDP: declare AI-generated images when uploading.
 **Prompt template** (fill in the subject column):
 `Black and white coloring book page for kids and adults. <SUBJECT>. Clean, bold, even black outlines on a pure white background, large open areas easy to color in, no shading, no grayscale, no filled black areas, no text, no color.`
 
-Already done (7): 01 Eiffel, 02 Taj Mahal, 03 Pyramids+Sphinx, 04 Great Wall, 05 Mount Fuji, 06 Statue of Liberty, 07 Leaning Tower of Pisa (see progress.md).
+Pages 01-07 were also made once in Canva (low-res previews, see progress.md). Recreate them in ChatGPT so all 30 share one style.
